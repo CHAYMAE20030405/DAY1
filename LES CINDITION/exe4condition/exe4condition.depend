@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1759049313 source:c:\users\atlas pro electro\desktop\sas2\day1\les cindition\exe4condition\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
